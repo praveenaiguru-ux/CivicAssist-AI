@@ -131,3 +131,14 @@ demo/            jury presentation materials
 ## Limitations and future scope
 
 This MVP is intended for demonstration and learning. Production use would require a threat model, formal privacy review, stronger secrets management, robust identity integration, policy governance and versioning, comprehensive tests, observability, resilience controls, accessibility review, and integration with an authorised production case-management system.
+
+
+## Architecture and demo references
+
+- [System architecture diagram (SVG)](docs/diagrams/CivicAssist_AI_System_Architecture.svg)
+- [Architecture source (Mermaid)](docs/diagrams/CivicAssist_AI_Architecture.mmd)
+- [Demo presentation narrative](demo/README.md)
+- [Jury Q&A](demo/Jury-QA.md)
+- [Runbook and demo flow](docs/13-Runbook-and-Demo-Flow.md)
+
+The original editable PowerPoint deck and PDF jury guide are retained in the project source archive; this repository currently includes their text-accessible narrative and Q&A equivalents rather than the binary office/PDF files.
