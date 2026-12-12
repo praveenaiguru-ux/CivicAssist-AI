@@ -1,0 +1,23 @@
+flowchart TD
+    Citizen[Citizen / Call Centre / Web Portal] --> UI[Streamlit Caseworker UI]
+    UI --> API[FastAPI Backend]
+    API --> Auth[JWT Authentication and Role Checks]
+    API --> PII[Input Validation and PII Masking]
+    PII --> DB[(Application SQLite)]
+    PII --> RAG[Custom RAG Pipeline]
+    KB[Policy and SLA Text Files] --> Chunk[110-word chunks / 20-word overlap]
+    Chunk --> VDB[(ChromaDB Vector Store)]
+    RAG --> VDB
+    VDB --> Evidence[Top 4 Semantic Matches]
+    Evidence --> Classifier[Gemini Optional / Rules Fallback]
+    Classifier --> Dup[Duplicate Similarity Check]
+    Dup --> Review[Recommendation, Evidence and Draft Response]
+    Review --> Decision{Human Supervisor Decision}
+    Decision -->|Reject| Audit[Audit Log]
+    Decision -->|Approve| Verify[Server-side Approval Verification]
+    Verify --> MCP[MCP Client / STDIO]
+    MCP --> Tools[MCP Server Tools]
+    Tools --> CRM[Mock CRM REST API]
+    CRM --> CRMDB[(CRM SQLite)]
+    CRM --> Ticket[Ticket ID and Status]
+    Ticket --> Audit
