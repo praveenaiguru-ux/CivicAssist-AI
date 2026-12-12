@@ -1,0 +1,7 @@
+Synthetic Departmental SLA Reference
+Municipal Sanitation: 24 hours.
+Water Supply Department: 12 hours.
+Electricity Department: 24 hours.
+Road Maintenance Department: 72 hours.
+Public Safety: immediate human review for imminent danger.
+These are demonstration values only and are not official government service commitments.

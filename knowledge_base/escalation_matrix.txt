@@ -1,0 +1,6 @@
+Escalation Matrix
+Critical: immediate human supervisor review; never auto-close or auto-resolve.
+High: notify responsible department and supervisor queue.
+Medium: standard department queue.
+Low: routine processing queue.
+Repeated similar complaints in the same ward should be flagged as a possible common incident for human review. Synthetic demonstration policy.
