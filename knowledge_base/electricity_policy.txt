@@ -1,0 +1,2 @@
+Electricity Service Policy
+The Electricity Department handles streetlight failures, public electrical supply issues and damaged public electrical infrastructure. Exposed wires, electric shocks or sparking equipment are critical and require immediate human review. Standard streetlight repair target is 24 hours.

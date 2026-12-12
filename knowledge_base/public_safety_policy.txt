@@ -1,0 +1,2 @@
+Public Safety Escalation Policy
+Reports involving fire, accidents, immediate threats to people, exposed live electrical wires or other imminent danger must be flagged Critical and routed for immediate human review. The AI must not dispatch emergency services or make emergency decisions autonomously.
