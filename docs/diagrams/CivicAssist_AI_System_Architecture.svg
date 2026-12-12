@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs><style>
+text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:34px;font-weight:700}.sub{font-size:17px;fill:#526078}.head{font-size:20px;font-weight:700}.body{font-size:16px}.small{font-size:14px;fill:#526078}
+.card{fill:#fff;stroke:#9aa9bd;stroke-width:2;rx:16}.blue{fill:#eaf2ff;stroke:#4b79bd}.green{fill:#eaf7ef;stroke:#4c9870}.gold{fill:#fff5df;stroke:#c49339}.purple{fill:#f2edff;stroke:#8664ba}
+.arrow{stroke:#50627b;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#50627b"/></marker></defs>
+<rect width="1400" height="900" fill="#f6f8fb"/>
+<text x="700" y="58" text-anchor="middle" class="title">CivicAssist AI — System Architecture</text>
+<text x="700" y="88" text-anchor="middle" class="sub">AI-assisted citizen grievance routing with human approval and MCP-based CRM integration</text>
+<rect x="60" y="145" width="230" height="120" class="card blue"/><text x="175" y="185" text-anchor="middle" class="head">Complaint Sources</text><text x="175" y="218" text-anchor="middle" class="body">Web portal · Email</text><text x="175" y="242" text-anchor="middle" class="body">Call centre · Social</text>
+<rect x="355" y="145" width="250" height="120" class="card blue"/><text x="480" y="185" text-anchor="middle" class="head">Streamlit UI</text><text x="480" y="218" text-anchor="middle" class="body">Complaint intake</text><text x="480" y="242" text-anchor="middle" class="body">Agent / Supervisor</text>
+<rect x="675" y="125" width="310" height="160" class="card blue"/><text x="830" y="165" text-anchor="middle" class="head">FastAPI Backend</text><text x="830" y="198" text-anchor="middle" class="body">JWT · RBAC · Input checks</text><text x="830" y="224" text-anchor="middle" class="body">PII masking · Workflow</text><text x="830" y="250" text-anchor="middle" class="body">Audit records · SQLite</text>
+<rect x="1060" y="145" width="280" height="120" class="card purple"/><text x="1200" y="185" text-anchor="middle" class="head">Policy Knowledge Base</text><text x="1200" y="218" text-anchor="middle" class="body">Synthetic policies / SLAs</text><text x="1200" y="242" text-anchor="middle" class="body">Chunking + embeddings</text>
+<path d="M290 205 H355 M605 205 H675 M985 205 H1060" class="arrow"/>
+<rect x="330" y="355" width="330" height="160" class="card purple"/><text x="495" y="395" text-anchor="middle" class="head">Custom RAG + ChromaDB</text><text x="495" y="430" text-anchor="middle" class="body">Semantic vector retrieval</text><text x="495" y="456" text-anchor="middle" class="body">Top policy / SLA passages</text><text x="495" y="482" text-anchor="middle" class="small">No BM25 hybrid retrieval</text>
+<rect x="730" y="355" width="330" height="160" class="card purple"/><text x="895" y="395" text-anchor="middle" class="head">AI Analysis</text><text x="895" y="430" text-anchor="middle" class="body">Gemini (optional)</text><text x="895" y="456" text-anchor="middle" class="body">Rules-based fallback</text><text x="895" y="482" text-anchor="middle" class="body">Category · Priority · Draft</text>
+<path d="M830 285 V320 H495 V355 M660 435 H730" class="arrow"/>
+<rect x="535" y="585" width="330" height="125" class="card gold"/><text x="700" y="625" text-anchor="middle" class="head">Human Review Gate</text><text x="700" y="658" text-anchor="middle" class="body">Edit · Approve · Reject</text><text x="700" y="684" text-anchor="middle" class="small">No ticket before approval</text>
+<path d="M895 515 V550 H700 V585" class="arrow"/>
+<rect x="80" y="755" width="300" height="100" class="card"/><text x="230" y="795" text-anchor="middle" class="head">Audit / Application DB</text><text x="230" y="825" text-anchor="middle" class="small">Complaint · Analysis · Approval</text>
+<rect x="535" y="755" width="330" height="100" class="card green"/><text x="700" y="795" text-anchor="middle" class="head">MCP Client / Server</text><text x="700" y="825" text-anchor="middle" class="small">STDIO tools + approval verification</text>
+<rect x="1020" y="755" width="300" height="100" class="card green"/><text x="1170" y="795" text-anchor="middle" class="head">Mock CRM REST API</text><text x="1170" y="825" text-anchor="middle" class="small">SQLite · Ticket ID · Status</text>
+<path d="M700 710 V755 M865 805 H1020 M535 805 H380" class="arrow"/>
+<text x="700" y="885" text-anchor="middle" class="small">Hackathon MVP · Synthetic demo data · Not connected to a production government CRM</text>
+</svg>
